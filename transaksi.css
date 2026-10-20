@@ -1,0 +1,420 @@
+```css
+/* =========================================
+   TRANSAKSI - CATATAN KEUANGAN
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eff6ff,
+            #f8fafc
+        );
+
+    color: #1e293b;
+
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   CONTAINER
+   ========================================= */
+
+.container {
+    width: 95%;
+    max-width: 1200px;
+
+    margin: 30px auto;
+}
+
+
+/* =========================================
+   HEADER
+   ========================================= */
+
+.header {
+    background: white;
+
+    padding: 25px 30px;
+
+    border-radius: 16px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+
+.header h1 {
+    margin-bottom: 5px;
+}
+
+
+.header p {
+    color: #64748b;
+}
+
+
+.header-right {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.header-right a {
+    text-decoration: none;
+
+    background: #2563eb;
+
+    color: white;
+
+    padding: 10px 15px;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+
+.header-right a:hover {
+    background: #1d4ed8;
+}
+
+
+.header-right .logout {
+    background: #ef4444;
+}
+
+
+.header-right .logout:hover {
+    background: #dc2626;
+}
+
+
+/* =========================================
+   FORM
+   ========================================= */
+
+.form-section {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 16px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+
+.form-section h2 {
+    margin-bottom: 25px;
+}
+
+
+form {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+
+.form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+
+.form-group label {
+    font-weight: 600;
+
+    font-size: 14px;
+}
+
+
+.form-group input,
+.form-group select {
+    width: 100%;
+
+    padding: 12px 14px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 9px;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+
+/* BUTTON */
+
+.button-save {
+    grid-column: 1 / -1;
+
+    border: none;
+
+    background: #2563eb;
+
+    color: white;
+
+    padding: 13px;
+
+    border-radius: 9px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.button-save:hover {
+    background: #1d4ed8;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   TABLE
+   ========================================= */
+
+.table-section {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+
+.table-header {
+    margin-bottom: 20px;
+}
+
+
+.table-header h2 {
+    margin-bottom: 5px;
+}
+
+
+.table-header p {
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 800px;
+}
+
+
+thead {
+    background: #eff6ff;
+}
+
+
+th {
+    padding: 14px;
+
+    text-align: left;
+
+    font-size: 14px;
+
+    color: #1e40af;
+}
+
+
+td {
+    padding: 14px;
+
+    border-bottom: 1px solid #e2e8f0;
+
+    font-size: 14px;
+}
+
+
+tbody tr {
+    transition: 0.2s;
+}
+
+
+tbody tr:hover {
+    background: #f8fafc;
+}
+
+
+/* =========================================
+   BADGE
+   ========================================= */
+
+.badge {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+
+.badge.income {
+    background: #dcfce7;
+
+    color: #15803d;
+}
+
+
+.badge.expense {
+    background: #fee2e2;
+
+    color: #b91c1c;
+}
+
+
+/* =========================================
+   JUMLAH
+   ========================================= */
+
+.amount {
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   DELETE
+   ========================================= */
+
+.delete {
+    background: #fee2e2;
+
+    color: #dc2626;
+
+    text-decoration: none;
+
+    padding: 7px 10px;
+
+    border-radius: 7px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+
+.delete:hover {
+    background: #fecaca;
+}
+
+
+/* =========================================
+   EMPTY
+   ========================================= */
+
+.empty {
+    text-align: center;
+
+    padding: 40px;
+
+    color: #64748b;
+}
+
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 700px) {
+
+    .container {
+        width: 92%;
+    }
+
+
+    .header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 20px;
+    }
+
+
+    .header-right {
+        flex-wrap: wrap;
+    }
+
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+
+    .button-save {
+        grid-column: auto;
+    }
+
+}
+```

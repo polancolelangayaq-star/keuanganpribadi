@@ -1,0 +1,358 @@
+/* =========================================================
+   STYLE CV - POLANCO LEU LELANG AYAQ
+   Tema: Modern, Clean, Blue Gradient
+   ========================================================= */
+
+/* ---------- RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff, #e0f2fe);
+    color: #1e293b;
+    line-height: 1.7;
+    padding: 40px 20px;
+}
+
+/* ---------- CONTAINER UTAMA ---------- */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.96);
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 15px 45px rgba(15, 23, 42, 0.15);
+}
+
+.unimor{
+    text-align: center ;
+}
+/* ---------- JUDUL ---------- */
+h1 {
+/* =========================
+   HEADER CV
+   ========================= */
+
+
+    /* Warna penuh pada header */
+    background: linear-gradient(135deg, #1e3a8a, #2563eb, #7c3aed);
+
+    /* Warna tulisan */
+    color: white;
+
+    /* Ukuran dan posisi */
+    text-align: center;
+    padding: 30px 15px;
+    margin: -40px -40px 25px -40px;
+
+    /* Tampilan */
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    /* Sudut bagian atas */
+    border-radius: 24px 24px 0 0;
+
+    /* Bayangan */
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+
+
+    text-align: center;
+    color: #0f172a;
+    font-size: 36px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    background: linear-gradient(135deg, #1d4ed8, #2563eb, #0ea5e9);  
+    font-weight: 700;
+}
+
+h2 {
+    color: #1d4ed8;
+    font-size: 24px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    padding-left: 14px;
+    border-left: 5px solid #2563eb;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #2563eb,
+        transparent
+    );
+    margin: 20px 0;
+}
+
+/* ---------- BAGIAN IDENTITAS ---------- */
+.Identitas {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 25px;
+    background: linear-gradient(135deg, #eff6ff, #ffffff);
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.08);
+}
+
+.Kolom-Foto {
+    width: 35%;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.Kolom-Foto img {
+    width: 230px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 6px solid white;
+    box-shadow: 0 10px 30px rgba(37, 99, 235, 0.25);
+    transition: all 0.4s ease;
+}
+
+.Kolom-Foto img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 35px rgba(37, 99, 235, 0.35);
+}
+
+/* Tabel informasi identitas */
+.Identitas td {
+    padding: 6px 8px;
+}
+
+.Identitas h2 {
+    margin-top: 0;
+}
+
+/* ---------- PARAGRAF ---------- */
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+    font-size: 16px;
+}
+
+strong {
+    color: #1d4ed8;
+}
+
+/* ---------- LIST ---------- */
+ol,
+ul {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+li {
+    padding: 7px 0;
+    transition: all 0.3s ease;
+}
+
+li:hover {
+    color: #2563eb;
+    transform: translateX(5px);
+}
+
+/* ---------- HOBI & MINAT ---------- */
+ul li::marker {
+    color: #2563eb;
+}
+
+/* ---------- LINK ---------- */
+a {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #1e40af;
+    text-decoration: underline;
+}
+
+/* ---------- TABEL MATA KULIAH ---------- */
+.tabel-matakuliah {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0 30px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.1);
+}
+
+.tabel-matakuliah th {
+    background: linear-gradient(135deg, #1d4ed8, #2563eb);
+    color: white;
+    padding: 14px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.tabel-matakuliah td {
+    padding: 13px;
+    border-bottom: 1px solid #dbeafe;
+    text-align: center;
+}
+
+.tabel-matakuliah td:nth-child(3) {
+    text-align: left;
+}
+
+.tabel-matakuliah tr:nth-child(even) {
+    background-color: #eff6ff;
+}
+
+.tabel-matakuliah tr:hover {
+    background-color: #dbeafe;
+    transition: 0.3s;
+}
+
+/* ---------- FORM KONTAK ---------- */
+form {
+    background: linear-gradient(135deg, #f8fafc, #eff6ff);
+    padding: 30px;
+    border-radius: 18px;
+    margin-top: 20px;
+    border: 1px solid #dbeafe;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+form div {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 7px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    background-color: white;
+    color: #1e293b;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Saat input diklik */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+/* Placeholder */
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* Textarea */
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* ---------- BUTTON ---------- */
+button {
+    border: none;
+    padding: 12px 22px;
+    margin-right: 8px;
+    margin-top: 5px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Tombol kirim */
+button[type="submit"] {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.25);
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+}
+
+/* Tombol reset */
+button[type="reset"] {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+button[type="reset"]:hover {
+    background: #cbd5e1;
+    transform: translateY(-3px);
+}
+
+/* ---------- FOOTER ---------- */
+.container > p:last-child {
+    text-align: center;
+    font-size: 14px;
+    color: #64748b;
+    margin-top: 10px;
+}
+
+.container > p:nth-last-child(2) {
+    text-align: center;
+    font-weight: bold;
+    color: #2563eb;
+    font-size: 15px;
+}
+
+/* ---------- RESPONSIVE TABLET ---------- */
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .container {
+        padding: 25px 20px;
+        border-radius: 18px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .Identitas {
+        display: block;
+        padding: 15px;
+    }
+
+    .Identitas tr {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .Kolom-Foto {
+        wi
+```

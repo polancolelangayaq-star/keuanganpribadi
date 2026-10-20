@@ -1,0 +1,124 @@
+```css
+/* ================================
+   STYLE FORM REGISTRASI
+   ================================ */
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Tampilan halaman */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+}
+
+/* Kotak form */
+form {
+    width: 400px;
+    padding: 35px;
+
+    background: white;
+    border-radius: 20px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Judul */
+h2 {
+    position: absolute;
+    top: 80px;
+
+    color: white;
+    font-size: 32px;
+    text-align: center;
+}
+
+/* Label */
+label {
+    display: block;
+    margin-bottom: 8px;
+
+    font-size: 15px;
+    font-weight: 600;
+    color: #334155;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 13px 15px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+
+    font-size: 15px;
+    outline: none;
+
+    transition: 0.3s;
+}
+
+/* Input ketika diklik */
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Placeholder */
+input::placeholder {
+    color: #94a3b8;
+}
+
+/* Tombol */
+button {
+    width: 100%;
+    padding: 13px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, #2563eb, #0284c7);
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Efek tombol */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+}
+
+/* Saat tombol ditekan */
+button:active {
+    transform: translateY(0);
+}
+
+/* Tampilan HP */
+@media (max-width: 500px) {
+
+    form {
+        width: 90%;
+        padding: 25px;
+    }
+
+    h2 {
+        top: 50px;
+        font-size: 26px;
+    }
+}
+```

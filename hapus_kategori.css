@@ -1,0 +1,13 @@
+.btn-hapus {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #dc3545;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn-hapus:hover {
+    background-color: #b02a37;
+}
