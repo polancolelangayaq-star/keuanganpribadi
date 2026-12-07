@@ -71,6 +71,9 @@
             Daftar
         </button>
 
+         <div class="auth-redirect" style="margin-top: 1.5rem; text-align: center; font-size: 0.85rem; color: var(--text-muted);">
+        <p>Sudah punya akun? <a href="./login.php" style="color: var(--lamp-accent); font-weight: 600; text-decoration: none;">Login di sini</a></p>
+        </div>
     </form>
 
 </body>

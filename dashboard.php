@@ -1,4 +1,3 @@
-```php
 <?php
 session_start();
 
@@ -171,8 +170,7 @@ $saldo = $total_pemasukan - $total_pengeluaran;
 
             </div>
 
-
-            <div class="card balance">
+             <div class="card balance">
 
                 <div class="card-icon">
                     💵
@@ -186,7 +184,7 @@ $saldo = $total_pemasukan - $total_pengeluaran;
             </div>
 
         </section>
-
+</body>
+</html>
 
         <!-- TRANSAKSI -->
-```
